@@ -1,5 +1,5 @@
-@import '../../breakpoints'
-@import '../../colors'
+@use '../../breakpoints'
+@use '../../colors'
 
 header
   align-items: center
@@ -9,7 +9,7 @@ header
   margin-bottom: 3em
   
   background: var(--header-background-color)
-  color: #{$nord07}
+  color: #{colors.$nord07}
 
   &>div
     display: flex
@@ -32,7 +32,7 @@ header
     background-color: #ffffff30
     border-radius: .25em
 
-@media (max-width: $breakpoint-md)
+@media (max-width: breakpoints.$breakpoint-md)
   header
     h1
       font-size: 3.5em

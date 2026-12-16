@@ -1,4 +1,4 @@
-@import '../../breakpoints'
+@use '../../breakpoints'
 
 section#stack
   h3
@@ -25,17 +25,17 @@ section#stack
         height: 1.5em
         margin-right: .5em
 
-@media (max-width: $breakpoint-xl)
+@media (max-width: breakpoints.$breakpoint-xl)
   section#stack .stack
     grid: auto-flow / 1fr 1fr 1fr
 
-@media (max-width: $breakpoint-lg)
+@media (max-width: breakpoints.$breakpoint-lg)
   section#stack .stack
     grid-column-gap: .5em
     grid-row-gap: .25em
     grid: auto-flow / 1fr 1fr
 
-@media (max-width: $breakpoint-md)
+@media (max-width: breakpoints.$breakpoint-md)
   section#stack .stack
     grid: auto-flow / 1fr
     margin: auto -0.5em

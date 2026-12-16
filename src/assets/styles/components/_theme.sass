@@ -1,24 +1,25 @@
-@import '../colors'
+@use "sass:color"
+@use '../colors'
 
 @media (prefers-color-scheme: light)
   body
-    --theme-color: #{$nord01}
-    --background-color: #{$nord07}
-    --background-color-darker: #{$nord05}
-    --header-background-color: #{$nord04}
-    --text-color: #{$nord01}
-    --text-secondary-color: #{$nord05}
-    --accent-color: #{$nord10}
+    --theme-color: #{colors.$nord01}
+    --background-color: #{colors.$nord07}
+    --background-color-darker: #{colors.$nord05}
+    --header-background-color: #{colors.$nord04}
+    --text-color: #{colors.$nord01}
+    --text-secondary-color: #{colors.$nord05}
+    --accent-color: #{colors.$nord10}
 
 @media (prefers-color-scheme: dark)
   body
-    --theme-color: #{$nord01}
-    --background-color: #{$nord01}
-    --background-color-darker: #{darken($nord01, 5%)}
-    --header-background-color: #{darken($nord01, 5%)}
-    --text-color: #{$nord07}
-    --text-secondary-color: #{$nord05}
-    --accent-color: #{$nord09}
+    --theme-color: #{colors.$nord01}
+    --background-color: #{colors.$nord01}
+    --background-color-darker: #{color.adjust(colors.$nord01, $lightness: -5%)}
+    --header-background-color: #{color.adjust(colors.$nord01, $lightness: -5%)}
+    --text-color: #{colors.$nord07}
+    --text-secondary-color: #{colors.$nord05}
+    --accent-color: #{colors.$nord09}
 
 .theme-switch-button svg
   display: block
