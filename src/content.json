@@ -36,16 +36,6 @@
         { "label": "Docker", "kind": "tool" },
         { "label": "Github Actions", "kind": "tool" }
       ]
-    },
-    {
-      "name": "badaiglon.fr",
-      "cv": false,
-      "description": "Ce site permettait à l'association sportive Badminton Aiglon de partager les dernières informations, les documents concernant les compétitions (dont le tournoi national \"Le tournoi des Aigles\"). Il n'est malheureusement plus en ligne.",
-      "tags": [
-        { "label": "PHP", "kind": "language" },
-        { "label": "JavaScript", "kind": "language" },
-        { "label": "Bootstrap", "kind": "framework" }
-      ]
     }
   ],
   "timeline": [

@@ -108,18 +108,16 @@
       <section>
         <h2>Mes projets</h2>
         <each loop="project in projects">
-          <if condition="project.cv !== false">
-            <article>
-              <h3>{{ project.name }}</h3>
-              <p class="meta"><a href="{{ project.url }}">En savoir plus<span class="visually-hidden"> sur {{ project.name }}</span></a></p>
-              <p>{{{ project.description }}}</p>
-              <ul class="tags" aria-label="Technologies">
-                <each loop="tag in project.tags">
-                  <li class="tag tag-{{ tag.kind }}">{{ tag.label }}</li>
-                </each>
-              </ul>
-            </article>
-          </if>
+          <article>
+            <h3>{{ project.name }}</h3>
+            <p class="meta"><a href="{{ project.url }}">En savoir plus<span class="visually-hidden"> sur {{ project.name }}</span></a></p>
+            <p>{{{ project.description }}}</p>
+            <ul class="tags" aria-label="Technologies">
+              <each loop="tag in project.tags">
+                <li class="tag tag-{{ tag.kind }}">{{ tag.label }}</li>
+              </each>
+            </ul>
+          </article>
         </each>
       </section>
     </main>
