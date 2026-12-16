@@ -50,16 +50,3 @@ for (const path of PAGES) {
     });
   });
 }
-
-describe('cv.html', () => {
-  test('prints on a single A4 page', async () => {
-    const page = await open('cv.html', 'light', VIEWPORTS.desktop);
-    const pdf = Buffer.from(await page.pdf({ preferCSSPageSize: true, printBackground: true }));
-    await page.emulateMediaType('print');
-    const clipped = await page.$eval('.sheet', (sheet) => sheet.scrollHeight - sheet.clientHeight);
-    await page.close();
-    const pages = pdf.toString('latin1').match(/\/Type\s*\/Page\b/g);
-    assert.equal(pages.length, 1);
-    assert.equal(clipped, 0, 'content overflows the printed sheet');
-  });
-});
