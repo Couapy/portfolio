@@ -29,13 +29,17 @@ header
   .presentation
     padding: 1.5em
     font-size: 1.2em
-    background-color: #ffffff30
+    background-color: var(--header-card-color)
     border-radius: .25em
+
+    a
+      color: inherit
 
 @media (max-width: breakpoints.$breakpoint-md)
   header
     h1
-      font-size: 3.5em
+      // A single word of the name must fit the narrowest screens
+      font-size: min(3.5em, 14vw)
 
     h2
       font-size: 1.8em

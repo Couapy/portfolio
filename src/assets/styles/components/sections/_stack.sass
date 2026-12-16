@@ -1,4 +1,5 @@
 @use '../../breakpoints'
+@use '../../colors'
 
 section#stack
   h3
@@ -24,6 +25,13 @@ section#stack
       img
         height: 1.5em
         margin-right: .5em
+
+@media (prefers-color-scheme: dark)
+  // Several logos are dark: give them a light backdrop
+  section#stack .stack img
+    padding: .15em
+    border-radius: .2em
+    background-color: #{colors.$nord06}
 
 @media (max-width: breakpoints.$breakpoint-xl)
   section#stack .stack

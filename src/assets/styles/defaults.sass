@@ -21,7 +21,11 @@ p
   margin-bottom: .25em
 
 a
-  color: #{colors.$nord11}
+  color: var(--link-color)
+
+:focus-visible
+  outline: 2px solid var(--accent-color)
+  outline-offset: 2px
 
 h1, h2
   margin-bottom: 1em

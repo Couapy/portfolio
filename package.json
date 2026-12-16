@@ -5,11 +5,15 @@
   "license": "MIT",
   "scripts": {
     "build": "parcel build src/index.html --public-url ./",
-    "dev": "parcel serve src/index.html"
+    "dev": "parcel serve src/index.html",
+    "test": "yarn build && node --test"
   },
   "devDependencies": {
+    "@axe-core/puppeteer": "^4.14.1",
     "@parcel/transformer-sass": "^2.16.4",
+    "axe-core": "^4.14.1",
     "parcel": "^2.16.4",
+    "puppeteer-core": "^26.2.0",
     "sass": "^1.109.0"
   },
   "resolutions": {

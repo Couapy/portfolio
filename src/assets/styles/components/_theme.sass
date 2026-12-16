@@ -10,6 +10,8 @@
     --text-color: #{colors.$nord01}
     --text-secondary-color: #{colors.$nord05}
     --accent-color: #{colors.$nord10}
+    --link-color: #{color.adjust(colors.$nord11, $lightness: -14%)}
+    --header-card-color: #{colors.$nord03}
 
 @media (prefers-color-scheme: dark)
   body
@@ -20,6 +22,8 @@
     --text-color: #{colors.$nord07}
     --text-secondary-color: #{colors.$nord05}
     --accent-color: #{colors.$nord09}
+    --link-color: #{colors.$nord09}
+    --header-card-color: #{colors.$nord01}
 
 .theme-switch-button svg
   display: block
