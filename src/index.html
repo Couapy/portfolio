@@ -3,90 +3,118 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Maël Marchand - Portfolio</title>
-  <meta name="description" content="Maël Marchand, ingénieur logiciel diplômé de l'UTT : parcours et compétences.">
-  <meta name="theme-color" content="#262b38">
+  <title>Maël Marchand · Ingénieur logiciel</title>
+  <meta name="description" content="Maël Marchand, ingénieur logiciel diplômé de l'UTT : je conçois, développe et mets en production des applications web.">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="./assets/images/profile.webp" type="image/webp">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mael.marchand.cloud/">
-  <meta property="og:title" content="Maël Marchand - Portfolio">
-  <meta property="og:description" content="Maël Marchand, ingénieur logiciel diplômé de l'UTT : parcours et compétences.">
+  <meta property="og:title" content="Maël Marchand · Ingénieur logiciel">
+  <meta property="og:description" content="Maël Marchand, ingénieur logiciel diplômé de l'UTT : je conçois, développe et mets en production des applications web.">
   <meta property="og:image" content="./assets/images/profile.webp">
 
   <script defer src="https://cloud.umami.is/script.js" data-website-id="8e91d32f-018c-44d2-b550-3d2efd6c9225"></script>
 
+  <link rel="stylesheet" href="./assets/styles/fonts.css">
   <link rel="stylesheet" href="./assets/styles/index.sass">
-  <script src="./assets/scripts/app.js" type="module" defer></script>
 </head>
 
 <body>
-  <header>
-    <div class="container reveal ">
-      <h1 class="reveal-1">Maël Marchand</h1>
-      <p class="subtitle reveal-2">Ingénieur logiciel</p>
-      <div class="presentation reveal-3">
-        Salut ! Je m'appelle Maël, je suis ingénieur logiciel diplômé de l'UTT.
-        Je travaille aujourd'hui sur Autoviza chez NGC-Data, où je conçois, développe et mets en production des
-        applications web.
-        Retrouvez sur ce site mon parcours et mes technologies.
-      </div>
-      <div class="actions reveal-4">
-        <a class="button button-primary" href="./cv.html">Voir mon CV</a>
-        <a class="button" href="#contact">Me contacter</a>
-      </div>
-      <p class="reveal-5">Développeur depuis 2018</p>
-    </div>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header wrap">
+    <a class="brand" href="./index.html">Maël Marchand</a>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="nav-cv" href="./cv.html">Mon CV</a></li>
+      </ul>
+    </nav>
   </header>
-  <main class="container">
-    <section id="formations" class="reveal">
-      <h2 class="reveal-1">Mes formations et expériences professionnelles</h2>
-      <div class="tree">
-        <each loop="step, i in timeline">
-          <div class="branch reveal-{{ i + 2 }}">
-            <p class="date">{{ step.dates }}</p>
-            <h3>{{ step.title }}</h3>
-            <p>{{{ step.description }}}</p>
-            <if condition="step.tags">
-              <p>
-                <each loop="tag in step.tags">
-                  <span class="tag tag-{{ tag.kind }}">{{ tag.label }}</span>
-                </each>
-              </p>
-            </if>
-          </div>
-        </each>
+
+  <main id="contenu">
+    <section class="hero wrap" aria-labelledby="accroche">
+      <div class="hero-text">
+        <p class="eyebrow">Ingénieur logiciel</p>
+        <h1 id="accroche">Je conçois, développe et mets en production des applications web.</h1>
+        <p class="lead">Diplômé de l'UTT, je travaille aujourd'hui sur Autoviza chez NGC-Data, du backend Django jusqu'au déploiement.</p>
+        <div class="actions">
+          <a class="button button-primary" href="./cv.html">Voir mon CV</a>
+          <a class="button" href="#contact">Me contacter</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="./assets/images/profile.webp" alt="Portrait de Maël Marchand" width="300" height="300">
+        <figcaption>Développeur depuis 2018</figcaption>
+      </figure>
+    </section>
+
+    <section id="parcours" class="background" aria-labelledby="parcours-titre">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2 id="parcours-titre" class="section-title">Parcours</h2>
+          <p>Expériences et formation, de la plus récente à la plus ancienne.</p>
+        </div>
+        <ol class="timeline">
+          <each loop="item in experience.concat(education)">
+            <li>
+              <p class="dates">{{ item.dates }}</p>
+              <div class="entry">
+                <h3>{{ item.title }}<if condition="item.organization"> · {{ item.organization }}</if></h3>
+                <p class="description">{{ item.description }}</p>
+                <p class="skills">{{ item.skills.join(' · ') }}</p>
+              </div>
+            </li>
+          </each>
+        </ol>
       </div>
     </section>
-    <section id="stack" class="reveal">
-      <h2 class="reveal-1">Mes compétences</h2>
-      <h3 class="reveal-2">Ma stack technologique</h3>
-      <div class="stack reveal-3">
-        <each loop="technology in stack">
-          <span><img src="./assets/images/{{ technology.logo }}" alt="" loading="lazy">{{ technology.name }}</span>
-        </each>
+
+    <section id="competences" class="skills-band" aria-labelledby="competences-titre">
+      <div class="wrap">
+        <h2 id="competences-titre" class="section-title">Compétences</h2>
+        <div class="skill-areas">
+          <each loop="skill in skills">
+            <div>
+              <h3>{{ skill.area }}</h3>
+              <ul>
+                <each loop="entry in skill.items">
+                  <li>{{ entry }}</li>
+                </each>
+              </ul>
+            </div>
+          </each>
+        </div>
+        <div class="extras">
+          <div>
+            <h3>Langues</h3>
+            <p>{{ languages.join(' · ') }}</p>
+          </div>
+          <div>
+            <h3>En dehors du code</h3>
+            <p>{{ interests.join(' · ') }}</p>
+          </div>
+        </div>
       </div>
-      <h3 class="reveal-4">Mes domaines de prédilection</h3>
-      <p class="reveal-5">
-        Grâce à ce large panel de technologie, cela me permet de développer des sites web (sites vitrine, e-commerce,
-        blog, etc.), mais également des applications de bureau.
-        J'ai également pour habitude de faire les mises en production des applications que je développe grâce à une
-        approche <a href="https://azure.microsoft.com/fr-fr/overview/what-is-devops/">DevOps</a>.
-      </p>
     </section>
   </main>
 
-  <footer id="contact">
-    <div class="container reveal">
-      <h2 class="reveal-1">Me contacter</h2>
-      <p class="reveal-2">Mail : <a href="mailto:contact@marchand.cloud">contact@marchand.cloud</a></p>
-      <p class="reveal-2">LinkedIn : <a href="https://www.linkedin.com/in/ma%C3%ABl-marchand-197718183/">@maël-marchand-197718183</a></p>
-      <p class="reveal-2">GitHub : <a href="https://github.com/Couapy">@Couapy</a></p>
-      <h3 class="reveal-3">À propos de ce site</h3>
-      <p class="reveal-4">Design et intégration réalisés par Maël Marchand.</p>
-      <p class="reveal-4">Code source sous <a href="https://github.com/Couapy/portfolio/blob/main/LICENSE">licence MIT</a>.</p>
+  <footer id="contact" class="site-footer">
+    <div class="wrap">
+      <h2>Un projet, une question ?</h2>
+      <a class="footer-mail" href="mailto:contact@marchand.cloud">contact@marchand.cloud</a>
+      <div class="footer-bottom">
+        <p>© Maël Marchand · Code source sous <a href="https://github.com/Couapy/portfolio/blob/main/LICENSE">licence MIT</a></p>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/ma%C3%ABl-marchand-197718183/">LinkedIn</a></li>
+          <li><a href="https://github.com/Couapy">GitHub</a></li>
+          <li><a href="./cv.html">CV</a></li>
+        </ul>
+      </div>
     </div>
   </footer>
 </body>

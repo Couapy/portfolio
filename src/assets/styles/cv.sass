@@ -1,11 +1,175 @@
-@use "fonts"
-@use "cv/defaults"
-@use "cv/toolbar"
-@use "cv/sheet"
-@use "cv/aside"
-@use "cv/main"
-@use "cv/tag"
+@use "base"
 
-@import '../../../node_modules/@fortawesome/fontawesome-free/css/fontawesome.css'
-@import '../../../node_modules/@fortawesome/fontawesome-free/css/brands.css'
-@import '../../../node_modules/@fortawesome/fontawesome-free/css/solid.css'
+$sheet-width: 210mm
+$sheet-height: 297mm
+$copy: #3d4250
+
+body
+  background: base.$band
+
+.toolbar
+  display: flex
+  flex-wrap: wrap
+  gap: 12px 24px
+  align-items: center
+  justify-content: space-between
+  width: $sheet-width
+  max-width: 100%
+  margin: 0 auto
+  padding: 24px clamp(16px, 4vw, 52px)
+  font-weight: 500
+
+  > a:not(.button)
+    color: base.$ink
+
+.sheet
+  display: flex
+  flex-direction: column
+  gap: 16px
+  width: $sheet-width
+  min-height: $sheet-height
+  margin: 0 auto 48px
+  padding: 48px 52px
+  background: #fff
+  box-shadow: 0 1px 4px rgba(17, 19, 24, .12)
+  font-size: 12.5px
+  line-height: 1.5
+
+  h2
+    font-family: base.$display
+    font-size: 15px
+    letter-spacing: .04em
+    text-transform: uppercase
+
+.cv-header
+  display: flex
+  flex-wrap: wrap
+  gap: 16px 28px
+  align-items: flex-start
+
+  > div
+    flex: 1 1 240px
+    min-width: 0
+
+  h1
+    font-family: base.$display
+    font-size: 40px
+    line-height: 1
+    // Tighter tracking makes PDF text extractors merge the name into one word
+    letter-spacing: -0.02em
+
+  img
+    flex: 0 0 96px
+    width: 96px
+    height: 120px
+    object-fit: cover
+    border-radius: 3px
+
+.role
+  margin-top: 8px
+  color: base.$accent
+  font-size: 11.5px
+  font-weight: 600
+  letter-spacing: .1em
+  text-transform: uppercase
+
+.summary
+  margin-top: 12px
+  color: $copy
+  font-size: 13.5px
+
+.contacts
+  display: flex
+  flex-wrap: wrap
+  gap: 4px 18px
+  margin-top: -6px
+  font-size: 12px
+  font-weight: 500
+
+  a
+    color: base.$ink
+    text-decoration: none
+
+.cv-section
+  padding-top: 12px
+  border-top: 2px solid base.$ink
+
+.entries
+  display: flex
+  flex-direction: column
+  gap: 10px
+  margin: 10px 0 0
+
+// Skill rows hold a single line each
+dl.entries
+  gap: 4px
+
+.cv-entry
+  display: flex
+  gap: 20px
+
+  > :last-child
+    flex: 1
+    min-width: 0
+    margin: 0
+    color: $copy
+
+// Left column: dates, project names and skill areas
+.side
+  flex: 0 0 120px
+  font-family: base.$display
+  font-size: inherit
+  font-weight: 700
+
+  a
+    color: base.$ink
+    text-decoration: none
+
+.experience .cv-entry:first-child .side
+  color: base.$accent
+
+.cv-entry h3
+  color: base.$ink
+  font-size: 13.5px
+  font-weight: 600
+
+.skills
+  margin-top: 3px
+  color: base.$muted
+  font-size: 11.5px
+  font-weight: 500
+
+// Below the width of a sheet, the CV becomes a fluid page
+@media screen and (max-width: $sheet-width)
+  .sheet
+    width: auto
+    min-height: 0
+    margin: 0
+    padding: 24px clamp(16px, 4vw, 52px)
+    box-shadow: none
+    font-size: 14px
+
+  .cv-entry
+    flex-direction: column
+    gap: 2px
+
+  .side
+    flex-basis: auto
+
+@page
+  size: A4
+  margin: 0
+
+@media print
+  body
+    background: none
+    print-color-adjust: exact
+
+  .toolbar
+    display: none
+
+  .sheet
+    height: $sheet-height
+    margin: 0
+    overflow: hidden
+    box-shadow: none

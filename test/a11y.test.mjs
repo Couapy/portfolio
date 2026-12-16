@@ -19,15 +19,7 @@ async function open(path, scheme, width) {
   await page.setViewport({ width, height: 800 });
   await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: scheme }]);
   await page.goto(pathToFileURL(resolve('dist', path)).href, { waitUntil: 'load' });
-  // Scroll through the page so every reveal animation runs, then wait for them to end
-  await page.evaluate(async () => {
-    document.documentElement.style.scrollBehavior = 'auto';
-    for (let y = 0; y <= document.body.scrollHeight; y += 200) {
-      window.scrollTo(0, y);
-      await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
-    }
-    await Promise.all(document.getAnimations().map((a) => a.finished));
-  });
+  await page.evaluate(() => document.fonts.ready);
   return page;
 }
 

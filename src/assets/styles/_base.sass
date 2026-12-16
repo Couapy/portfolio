@@ -1,0 +1,65 @@
+$ink: #111318
+$text: #4b5060
+$muted: #5b6070
+$accent: #2448ff
+$accent-dark: #1530c4
+$rule: #e3e5ea
+$band: #f4f5f7
+$display: "Space Grotesk", sans-serif
+$body: Inter, system-ui, sans-serif
+
+*, *::before, *::after
+  box-sizing: border-box
+
+body
+  margin: 0
+  color: $ink
+  background: #fff
+  font-family: $body
+  line-height: 1.6
+
+h1, h2, h3, p, ol, ul, figure
+  margin: 0
+
+ol, ul
+  padding: 0
+  list-style: none
+
+h1, h2, h3
+  text-wrap: balance
+
+img
+  display: block
+  max-width: 100%
+
+a
+  color: $accent
+
+  &:hover
+    color: $accent-dark
+
+:focus-visible
+  outline: 3px solid $accent
+  outline-offset: 3px
+
+.button
+  display: inline-block
+  padding: 14px 26px
+  border: 2px solid $ink
+  border-radius: 999px
+  color: $ink
+  font-weight: 600
+  text-decoration: none
+
+  &:hover
+    color: #fff
+    background: $ink
+
+.button-primary
+  border-color: $accent
+  color: #fff
+  background: $accent
+
+  &:hover
+    border-color: $accent-dark
+    background: $accent-dark
