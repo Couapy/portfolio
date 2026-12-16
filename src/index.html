@@ -6,7 +6,15 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Maël Marchand - Portfolio</title>
+  <meta name="description" content="Maël Marchand, ingénieur logiciel diplômé de l'UTT : projets, parcours et compétences.">
   <meta name="theme-color" content="#2e3440">
+  <link rel="icon" href="./assets/images/profile.webp" type="image/webp">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mael.marchand.cloud/">
+  <meta property="og:title" content="Maël Marchand - Portfolio">
+  <meta property="og:description" content="Maël Marchand, ingénieur logiciel diplômé de l'UTT : projets, parcours et compétences.">
+  <meta property="og:image" content="./assets/images/profile.webp">
 
   <script defer src="https://cloud.umami.is/script.js" data-website-id="8e91d32f-018c-44d2-b550-3d2efd6c9225"></script>
 
@@ -18,15 +26,18 @@
   <header>
     <div class="container reveal ">
       <h1 class="reveal-1">Maël Marchand</h1>
-      <h2 class="reveal-2">Ingénieur logiciel</h2>
+      <p class="subtitle reveal-2">Ingénieur logiciel</p>
       <div class="presentation reveal-3">
         Salut ! Je m'appelle Maël, je suis ingénieur logiciel diplômé de l'UTT.
         Je travaille aujourd'hui sur Autoviza chez NGC-Data, où je conçois, développe et mets en production des
         applications web.
         Retrouvez sur ce site mes réalisations et mes technologies.
-        N'hésitez pas à <a href="#contact">me contacter</a> ou à consulter <a href="./cv.html">mon CV</a> !
       </div>
-      <p class="reveal-4">Développeur depuis 2018</p>
+      <div class="actions reveal-4">
+        <a class="button button-primary" href="./cv.html">Voir mon CV</a>
+        <a class="button" href="#contact">Me contacter</a>
+      </div>
+      <p class="reveal-5">Développeur depuis 2018</p>
     </div>
   </header>
   <main class="container">
@@ -42,7 +53,7 @@
             </each>
           </p>
           <if condition="project.url">
-            <p><a href="{{ project.url }}">En savoir plus</a></p>
+            <p><a href="{{ project.url }}">En savoir plus<span class="visually-hidden"> sur {{ project.name }}</span></a></p>
           </if>
         </div>
       </each>
@@ -52,7 +63,7 @@
           Puisqu'un développeur n'arrête jamais d'apprendre, je vous propose de venir faire un tour sur mon github pour
           voir ce sur quoi je travaille d'arrache pied.
         </p>
-        <p><a href="https://github.com/Couapy">Rejoignons-nous ici !</a></p>
+        <p><a href="https://github.com/Couapy">Voir mon GitHub</a></p>
       </div>
     </section>
     <section id="formations" class="reveal">
@@ -96,14 +107,11 @@
     <div class="container reveal">
       <h2 class="reveal-1">Me contacter</h2>
       <p class="reveal-2">Mail : <a href="mailto:contact@marchand.cloud">contact@marchand.cloud</a></p>
-      <p class="reveal-2">Linkedin : <a href="https://www.linkedin.com/in/ma%C3%ABl-marchand-197718183/"
-         >@maël-marchand-197718183</a></p>
+      <p class="reveal-2">LinkedIn : <a href="https://www.linkedin.com/in/ma%C3%ABl-marchand-197718183/">@maël-marchand-197718183</a></p>
       <p class="reveal-2">GitHub : <a href="https://github.com/Couapy">@Couapy</a></p>
-      <h3 class="reveal-3">A propos de ce site</h3>
-      <p class="reveal-4">Design et intégration réalisés par <a href="https://mael.marchand.cloud">Maël
-          Marchand</a>.</p>
-      <p class="reveal-4">Projet sous <a href="https://github.com/Couapy/portfolio/blob/main/LICENSE"
-         >licence</a>.</p>
+      <h3 class="reveal-3">À propos de ce site</h3>
+      <p class="reveal-4">Design et intégration réalisés par Maël Marchand.</p>
+      <p class="reveal-4">Code source sous <a href="https://github.com/Couapy/portfolio/blob/main/LICENSE">licence MIT</a>.</p>
     </div>
   </footer>
 </body>
