@@ -1,0 +1,41 @@
+@use '../colors'
+
+.toolbar
+  display: flex
+  flex-wrap: wrap
+  align-items: center
+  justify-content: space-between
+  gap: 1em
+  width: 21cm
+  max-width: 100%
+  margin: 0 auto
+  padding: 2em 5mm
+  color: colors.$nord06
+  font-size: 1.1em
+
+  a
+    color: colors.$nord06
+
+  p
+    margin-top: .5em
+    font-size: .9em
+    color: colors.$nord05
+
+  button
+    display: inline-flex
+    align-items: center
+    gap: .5em
+    padding: .6em 1em
+    border: none
+    border-radius: .25em
+    font: inherit
+    color: colors.$nord01
+    background-color: colors.$nord08
+    cursor: pointer
+
+    &:hover
+      background-color: colors.$nord07
+
+@media print
+  .toolbar
+    display: none

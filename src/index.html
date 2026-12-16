@@ -23,7 +23,7 @@
         Salut ! Je m'appelle Maël, et je suis développeur fullstack.
         Je conçois, développe et mets en production des applications web.
         Retrouvez sur ce site mes réalisations et mes technologies.
-        N'hésitez pas à <a href="#contact">me contacter</a> ou à regarder <a href="https://cv.mael.marchand.cloud/">mon
+        N'hésitez pas à <a href="#contact">me contacter</a> ou à regarder <a href="./cv.html">mon
           CV par ici</a> !
       </div>
       <p class="reveal-4">Développeur depuis 2018</p>
@@ -63,6 +63,13 @@
             <p class="date">{{ step.dates }}</p>
             <h3>{{ step.title }}</h3>
             <p>{{{ step.description }}}</p>
+            <if condition="step.tags">
+              <p>
+                <each loop="tag in step.tags">
+                  <span class="tag tag-{{ tag.kind }}">{{ tag.label }}</span>
+                </each>
+              </p>
+            </if>
           </div>
         </each>
       </div>

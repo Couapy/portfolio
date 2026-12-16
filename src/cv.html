@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="./assets/images/profile.webp" type="image/webp">
+
+  <title>Maël Marchand - Curriculum Vitae</title>
+  <meta name="description" content="Maël Marchand - Développeur fullstack. Développement de solutions logicielles Django, Python, React, Node.js, Javascript, Docker, Kubernetes. Conception, réalisation et mise en production de solution sur mesure. Consultez diplômes / formations, projets, expériences et stack technologique.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mael.marchand.cloud/cv">
+  <meta property="og:title" content="Maël Marchand - Curriculum Vitae">
+  <meta property="og:description" content="Maël Marchand - Développeur fullstack. Développement de solutions logicielles Django, Python, React, Node.js, Javascript, Docker, Kubernetes.">
+  <meta property="og:image" content="./assets/images/profile.webp">
+
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="3d934f3f-0152-4c19-9157-df8f21ea650c"></script>
+
+  <link rel="stylesheet" href="./assets/styles/cv.sass">
+  <script src="./assets/scripts/cv.js" type="module"></script>
+</head>
+
+<body>
+  <header class="toolbar">
+    <a href="./index.html">Retour au portfolio</a>
+    <div>
+      <button type="button" data-print>
+        <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+        Imprimer ou enregistrer en PDF
+      </button>
+      <p>Choisissez « Enregistrer au format PDF » comme destination.</p>
+    </div>
+  </header>
+
+  <div class="sheet">
+    <aside>
+      <img src="./assets/images/profile.webp" alt="Photo de Maël Marchand">
+      <section>
+        <h1>Marchand Maël</h1>
+        <p class="subtitle"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Ingénieur logiciel</p>
+        <p><em><i class="fa-solid fa-flag" aria-hidden="true"></i> Français — <i class="fa-solid fa-cake-candles" aria-hidden="true"></i> 21 ans</em></p>
+      </section>
+      <section>
+        <h2>Me contacter</h2>
+        <dl class="contacts">
+          <dt><i class="fa-solid fa-envelope" aria-hidden="true"></i> Adresse e-mail</dt>
+          <dd><a href="mailto:contact@marchand.cloud">contact@marchand.cloud</a></dd>
+          <dt><i class="fa-solid fa-phone" aria-hidden="true"></i> Téléphone</dt>
+          <dd><a href="tel:+33782882623">07 82 88 26 23</a></dd>
+          <dt><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</dt>
+          <dd><a href="https://www.linkedin.com/in/ma%C3%ABl-marchand-197718183/">@maël-marchand-197718183</a></dd>
+          <dt><i class="fa-brands fa-square-github" aria-hidden="true"></i> GitHub</dt>
+          <dd><a href="https://github.com/Couapy/">@Couapy</a></dd>
+          <dt><i class="fa-solid fa-earth-americas" aria-hidden="true"></i> Portfolio</dt>
+          <dd><a href="https://mael.marchand.cloud">mael.marchand.cloud</a></dd>
+        </dl>
+      </section>
+      <section>
+        <h2>Langues</h2>
+        <ul>
+          <li>Français (langue courante)</li>
+          <li>Anglais B2 - Linguaskill</li>
+          <li>Espagnol B1 - SIELE</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Centres d'intérêts</h2>
+        <ul>
+          <li>Natation (BNSSA validé)</li>
+          <li>Badminton</li>
+          <li>Secourisme (PSE1 validé)</li>
+        </ul>
+      </section>
+    </aside>
+
+    <main>
+      <section>
+        <h2>Mon profil - Ingénieur Logiciel - UTT</h2>
+        <p>
+          J'ai commencé le développement il y a une dizaine d'années dans l'optique de créer mon premier site web.
+          Désormais, étudiant ingénieur, je continue de perfectionner mon profil autodidacte.
+        </p>
+        <p>
+          Voulant mettre en oeuvre mes compétences et démontrer mon savoir-faire, j'ai créé une micro-entreprise en
+          parallèle de mes études. Ainsi j'offre à mes clients des prestations fullstack, en concevant, développant, et
+          déployant leurs applications.
+        </p>
+      </section>
+
+      <section>
+        <h2>Mes formations et expériences professionnelles</h2>
+        <each loop="step in timeline">
+          <if condition="step.cv !== false">
+            <article>
+              <h3>{{ step.title }}</h3>
+              <p class="meta">{{ step.dates }}</p>
+              <p>{{{ step.description }}}</p>
+              <ul class="tags" aria-label="Technologies">
+                <each loop="tag in step.tags">
+                  <li class="tag tag-{{ tag.kind }}">{{ tag.label }}</li>
+                </each>
+              </ul>
+            </article>
+          </if>
+        </each>
+      </section>
+
+      <section>
+        <h2>Mes projets</h2>
+        <each loop="project in projects">
+          <if condition="project.cv !== false">
+            <article>
+              <h3>{{ project.name }}</h3>
+              <p class="meta"><a href="{{ project.url }}">En savoir plus<span class="visually-hidden"> sur {{ project.name }}</span></a></p>
+              <p>{{{ project.description }}}</p>
+              <ul class="tags" aria-label="Technologies">
+                <each loop="tag in project.tags">
+                  <li class="tag tag-{{ tag.kind }}">{{ tag.label }}</li>
+                </each>
+              </ul>
+            </article>
+          </if>
+        </each>
+      </section>
+    </main>
+  </div>
+</body>
+
+</html>

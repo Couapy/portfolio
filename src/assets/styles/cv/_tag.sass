@@ -1,0 +1,24 @@
+@use "sass:color"
+@use '../colors'
+
+@mixin tag-color($color)
+  background-color: color.adjust($color, $lightness: 20%)
+  color: color.adjust($color, $lightness: -35%)
+
+.tags
+  display: flex
+  flex-wrap: wrap
+  gap: .25em
+  margin: .25em 0 .5em
+
+.tag
+  padding: .2em .4em
+  border-radius: .175em
+  font-size: .85em
+  @include tag-color(colors.$nord13)
+
+  &.tag-language
+    @include tag-color(colors.$nord08)
+
+  &.tag-tool
+    @include tag-color(colors.$nord16)

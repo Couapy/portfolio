@@ -39,6 +39,7 @@
     },
     {
       "name": "badaiglon.fr",
+      "cv": false,
       "description": "Ce site permettait à l'association sportive Badminton Aiglon de partager les dernières informations, les documents concernant les compétitions (dont le tournoi national \"Le tournoi des Aigles\"). Il n'est malheureusement plus en ligne.",
       "tags": [
         { "label": "PHP", "kind": "language" },
@@ -51,26 +52,51 @@
     {
       "dates": "2022 - aujourd'hui",
       "title": "Développement freelance",
-      "description": "À la suite de mon stage, j'ai décidé de me lancer dans le monde professionnel en proposant mes compétences acquises depuis des années. Il s'agit principalement de développement web avec <a href=\"https://www.djangoproject.com/\">Django</a> et <a href=\"https://reactjs.org/\">React</a>."
+      "description": "À la suite de mon stage, j'ai décidé de me lancer dans le monde professionnel en proposant mes compétences acquises depuis des années. Il s'agit principalement de développement web avec <a href=\"https://www.djangoproject.com/\">Django</a> et <a href=\"https://reactjs.org/\">React</a>.",
+      "tags": [
+        { "label": "JavaScript", "kind": "language" },
+        { "label": "React", "kind": "framework" },
+        { "label": "Node.js / Express.js", "kind": "framework" },
+        { "label": "Docker", "kind": "tool" },
+        { "label": "Kubernetes", "kind": "tool" },
+        { "label": "Github Actions", "kind": "tool" }
+      ]
     },
     {
       "dates": "2018 - Aujourd'hui",
       "title": "Formation autodidacte Django / React",
+      "cv": false,
       "description": "Depuis plusieurs années, je me forme à la stack technologique fullstack suivante : Django pour le backend, et React.js pour le frontend. Je les apprécie particulièrement pour leur puissance, et leur efficacité me permettant de réaliser mes projets le plus rapidement et plus qualitativement possible."
     },
     {
       "dates": "2021 (6 mois)",
       "title": "Stage ingénieur",
-      "description": "Dans le cadre de ma formation ingénieur, j'ai été accueilli chez <a href=\"https://consignity.fr\">Consignity</a>. Lors de ce stage j'ai pu maîtriser <a href=\"https://nodejs.org/\">Node.js</a>, ainsi que <a href=\"https://reactjs.org/\">React</a>. L'accent a été mis sur le traitement de données en temps réel."
+      "description": "Dans le cadre de ma formation ingénieur, j'ai été accueilli chez <a href=\"https://consignity.fr\">Consignity</a>. Lors de ce stage j'ai pu maîtriser <a href=\"https://nodejs.org/\">Node.js</a>, ainsi que <a href=\"https://reactjs.org/\">React</a>. L'accent a été mis sur le traitement de données en temps réel (réseau & systèmes de notifications).",
+      "tags": [
+        { "label": "JavaScript", "kind": "language" },
+        { "label": "React", "kind": "framework" },
+        { "label": "Node.js / Express.js", "kind": "framework" },
+        { "label": "Docker", "kind": "tool" },
+        { "label": "Kubernetes", "kind": "tool" },
+        { "label": "Github Actions", "kind": "tool" }
+      ]
     },
     {
       "dates": "2018 - 2023",
       "title": "Diplôme d'ingénieur spécialité Informatique",
-      "description": "L'UTT (<a href=\"https://www.utt.fr/\">Université de Technologie de Troyes</a>) est une école d'ingénieur publique offrant la formation ISI (<a href=\"https://www.utt.fr/formations/diplome-d-ingenieur/informatique-et-systemes-d-information\">Informatique et Systèmes d'Information</a>). Durant cette formation, j'ai pu maîtriser de nombreuses compétences parmi lesquelles se trouvent la conception logicielle, le développement logiciel, la gestion de projet, ou encore le déploiement d'applications en production."
+      "description": "L'UTT (<a href=\"https://www.utt.fr/\">Université de Technologie de Troyes</a>) est une école d'ingénieur publique offrant la formation ISI (<a href=\"https://www.utt.fr/formations/diplome-d-ingenieur/informatique-et-systemes-d-information\">Informatique et Systèmes d'Information</a>). Durant cette formation, j'ai pu maîtriser de nombreuses compétences parmi lesquelles se trouvent la conception logicielle, le développement logiciel, la gestion de projet, ou encore le déploiement d'applications en production.",
+      "tags": [
+        { "label": "C", "kind": "language" },
+        { "label": "Java", "kind": "language" },
+        { "label": "Docker", "kind": "tool" },
+        { "label": "Gestion de projet", "kind": "tool" },
+        { "label": "Agile / Scrum", "kind": "tool" }
+      ]
     },
     {
       "dates": "2015 - 2018",
       "title": "Baccalauréat",
+      "cv": false,
       "description": "Diplôme d'État, série S/SVT, spécialité ISN (Informatique et Sciences du Numérique). Obtenu avec mention Bien."
     }
   ],

@@ -5,7 +5,7 @@ import { resolve } from 'node:path';
 import puppeteer from 'puppeteer-core';
 import { AxePuppeteer } from '@axe-core/puppeteer';
 
-const PAGES = ['index.html'];
+const PAGES = ['index.html', 'cv.html'];
 const SCHEMES = ['light', 'dark'];
 const VIEWPORTS = { desktop: 1280, mobile: 320 };
 const WCAG_TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'];
@@ -58,3 +58,13 @@ for (const path of PAGES) {
     });
   });
 }
+
+describe('cv.html', () => {
+  test('prints on a single A4 page', async () => {
+    const page = await open('cv.html', 'light', VIEWPORTS.desktop);
+    const pdf = Buffer.from(await page.pdf({ preferCSSPageSize: true, printBackground: true }));
+    await page.close();
+    const pages = pdf.toString('latin1').match(/\/Type\s*\/Page\b/g);
+    assert.equal(pages.length, 1);
+  });
+});
