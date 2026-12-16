@@ -13,6 +13,7 @@
     "@parcel/transformer-sass": "^2.16.4",
     "axe-core": "^4.14.1",
     "parcel": "^2.16.4",
+    "posthtml-expressions": "^1.11.4",
     "puppeteer-core": "^26.2.0",
     "sass": "^1.109.0"
   },

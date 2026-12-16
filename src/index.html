@@ -32,69 +32,20 @@
   <main class="container">
     <section id="projects" class="reveal">
       <h2 class="reveal-1">Mes projets</h2>
-      <div class="project reveal-2">
-        <h3>mc-manager</h3>
-        <p>
-          Ce projet répond à une problématique personnelle : voulant jouer avec des amis et héberger les
-          serveurs Minecraft sur mon serveur personnel, j'ai développé un dashboard permettant d'administrer ces
-          derniers. Il inclut un système de partage et de permissions.
-          Depuis, lancer une nouvelle instance de serveur Minecraft n'a jamais été aussi simple sans hébergeur.
-        </p>
-        <p>
-          <span class="tag tag-language">Python</span>
-          <span class="tag tag-language">HTML/CSS</span>
-          <span class="tag tag-language">JavaScript</span>
-          <span class="tag tag-framework">Django</span>
-          <span class="tag tag-framework">Bootstrap</span>
-          <span class="tag tag-tool">Docker</span>
-          <span class="tag tag-tool">Github Actions</span>
-        </p>
-        <p><a href="https://github.com/Couapy/mc-manager">En savoir plus</a></p>
-      </div>
-      <div class="project reveal-3">
-        <h3>dynhost-updater</h3>
-        <p>
-          Hébergeant mes applications sur mon serveur personnel à domicile sans IP statique, j'ai développé un
-          utilitaire qui met à jour les DNS lorsque l'IP dynamique change.
-        </p>
-        <p>
-          <span class="tag tag-language">Python</span>
-          <span class="tag tag-tool">Docker</span>
-        </p>
-        <p><a href="https://github.com/Couapy/dynhost-updater">En savoir plus</a></p>
-      </div>
-      <div class="project reveal-4">
-        <h3>django-template</h3>
-        <p>
-          Il s'agit d'une bibliothèque d'applications Django prêtes à l'emploi afin de démarrer un projet rapidement.
-          Le développement s'est reposé sur le principe de <em>"ne pas réinventer la roue"</em>.
-          Dans ces applications se trouvent une application de gestion de profil utilisateur, de zone de commentaire,
-          ou encore une solution e-commerce.
-        </p>
-        <p>
-          <span class="tag tag-language">Python</span>
-          <span class="tag tag-language">HTML/CSS</span>
-          <span class="tag tag-language">JavaScript</span>
-          <span class="tag tag-framework">Django</span>
-          <span class="tag tag-framework">Bootstrap</span>
-          <span class="tag tag-tool">Docker</span>
-          <span class="tag tag-tool">Github Actions</span>
-        </p>
-        <p><a href="https://github.com/Couapy/django-template">En savoir plus</a></p>
-      </div>
-      <div class="project reveal-5">
-        <h3>badaiglon.fr</h3>
-        <p>
-          Ce site permettait à l'association sportive Badminton Aiglon de partager les dernières informations, les
-          documents concernant les compétitions (dont le tournoi national "Le tournoi des Aigles").
-          Il n'est malheureusement plus en ligne.
-        </p>
-        <p>
-          <span class="tag tag-language">PHP</span>
-          <span class="tag tag-language">JavaScript</span>
-          <span class="tag tag-framework">Bootstrap</span>
-        </p>
-      </div>
+      <each loop="project, i in projects">
+        <div class="project reveal-{{ i + 2 }}">
+          <h3>{{ project.name }}</h3>
+          <p>{{{ project.description }}}</p>
+          <p>
+            <each loop="tag in project.tags">
+              <span class="tag tag-{{ tag.kind }}">{{ tag.label }}</span>
+            </each>
+          </p>
+          <if condition="project.url">
+            <p><a href="{{ project.url }}">En savoir plus</a></p>
+          </if>
+        </div>
+      </each>
       <div class="project reveal-6">
         <h3>Mes autres projets</h3>
         <p>
@@ -107,77 +58,22 @@
     <section id="formations" class="reveal">
       <h2 class="reveal-1">Mes formations et expériences professionnelles</h2>
       <div class="tree">
-        <div class="branch reveal-2">
-          <p class="date">2022 - aujourd'hui</p>
-          <h3>Développement freelance</h3>
-          <p>
-            À la suite de mon stage, j'ai décidé de me lancer dans le monde professionnel
-            en proposant mes compétences acquises depuis des années.
-            Il s'agit principalement de développement web avec
-            <a href="https://www.djangoproject.com/">Django</a> et
-            <a href="https://reactjs.org/">React</a>.
-          </p>
-        </div>
-        <div class="branch reveal-3">
-          <p class="date">2018 - Aujourd'hui</p>
-          <h3>Formation autodidacte Django / React</h3>
-          <p>
-            Depuis plusieurs années, je me forme à la stack technologique fullstack suivante :
-            Django pour le backend, et React.js pour le frontend.
-            Je les apprécie particulièrement pour leur puissance, et leur efficacité me permettant
-            de réaliser mes projets le plus rapidement et plus qualitativement possible.
-          </p>
-        </div>
-        <div class="branch reveal-4">
-          <p class="date">2021 (6 mois)</p>
-          <h3>Stage ingénieur</h3>
-          <p>
-            Dans le cadre de ma formation ingénieur, j'ai été accueilli chez <a
-              href="https://consignity.fr">Consignity</a>.
-            Lors de ce stage j'ai pu maîtriser <a href="https://nodejs.org/">Node.js</a>,
-            ainsi que <a href="https://reactjs.org/">React</a>.
-            L'accent a été mis sur le traitement de données en temps réel.
-          </p>
-        </div>
-        <div class="branch reveal-5">
-          <p class="date">2018 - 2023</p>
-          <h3>Diplôme d'ingénieur spécialité Informatique</h3>
-          <p>
-            L'UTT (<a href="https://www.utt.fr/">Université de Technologie de Troyes</a>) est une école
-            d'ingénieur publique offrant la formation ISI (<a
-              href="https://www.utt.fr/formations/diplome-d-ingenieur/informatique-et-systemes-d-information"
-             >Informatique et Systèmes d'Information</a>).
-            Durant cette formation, j'ai pu maîtriser de nombreuses compétences parmi lesquelles se
-            trouvent la conception logicielle, le développement logiciel, la gestion de projet, ou encore
-            le déploiement d'applications en production.
-          </p>
-        </div>
-        <div class="branch reveal-6">
-          <p class="date">2015 - 2018</p>
-          <h3>Baccalauréat</h3>
-          <p>
-            Diplôme d'État, série S/SVT, spécialité ISN (Informatique et Sciences
-            du Numérique). Obtenu avec mention Bien.
-          </p>
-        </div>
+        <each loop="step, i in timeline">
+          <div class="branch reveal-{{ i + 2 }}">
+            <p class="date">{{ step.dates }}</p>
+            <h3>{{ step.title }}</h3>
+            <p>{{{ step.description }}}</p>
+          </div>
+        </each>
       </div>
     </section>
     <section id="stack" class="reveal">
       <h2 class="reveal-1">Mes compétences</h2>
       <h3 class="reveal-2">Ma stack technologique</h3>
       <div class="stack reveal-3">
-        <span><img src="./assets/images/django.svg" alt="" loading="lazy">Django</span>
-        <span><img src="./assets/images/python.svg" alt="" loading="lazy">Python</span>
-        <span><img src="./assets/images/nodejs.svg" alt="" loading="lazy">NodeJS</span>
-        <span><img src="./assets/images/javascript.svg" alt="" loading="lazy">JavaScript</span>
-        <span><img src="./assets/images/html5.svg" alt="" loading="lazy">HTML5</span>
-        <span><img src="./assets/images/css3.svg" alt="" loading="lazy">CSS3</span>
-        <span><img src="./assets/images/sass.svg" alt="" loading="lazy">Sass</span>
-        <span><img src="./assets/images/bootstrap.svg" alt="" loading="lazy">Bootstrap</span>
-        <span><img src="./assets/images/docker.svg" alt="" loading="lazy">Docker</span>
-        <span><img src="./assets/images/linux.svg" alt="" loading="lazy">Linux</span>
-        <span><img src="./assets/images/git.svg" alt="" loading="lazy">Git</span>
-        <span><img src="./assets/images/github.svg" alt="" loading="lazy">GitHub</span>
+        <each loop="technology in stack">
+          <span><img src="./assets/images/{{ technology.logo }}" alt="" loading="lazy">{{ technology.name }}</span>
+        </each>
       </div>
       <h3 class="reveal-4">Mes domaines de prédilection</h3>
       <p class="reveal-5">
