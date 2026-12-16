@@ -3,205 +3,118 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Maël Marchand - Portfolio</title>
-  <meta name="theme-color" content="#2e3440">
+  <title>Maël Marchand · Ingénieur logiciel</title>
+  <meta name="description" content="Maël Marchand, ingénieur logiciel diplômé de l'UTT : je conçois, développe et mets en production des applications web.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="./assets/images/profile.webp" type="image/webp">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mael.marchand.cloud/">
+  <meta property="og:title" content="Maël Marchand · Ingénieur logiciel">
+  <meta property="og:description" content="Maël Marchand, ingénieur logiciel diplômé de l'UTT : je conçois, développe et mets en production des applications web.">
+  <meta property="og:image" content="./assets/images/profile.webp">
 
   <script defer src="https://cloud.umami.is/script.js" data-website-id="8e91d32f-018c-44d2-b550-3d2efd6c9225"></script>
 
+  <link rel="stylesheet" href="./assets/styles/fonts.css">
   <link rel="stylesheet" href="./assets/styles/index.sass">
-  <script src="./assets/scripts/app.js" type="module" defer></script>
 </head>
 
 <body>
-  <header>
-    <div class="container reveal ">
-      <h1 class="reveal-1">Marchand Maël</h1>
-      <h2 class="reveal-2">Développeur junior full-stack</h2>
-      <div class="presentation reveal-3">
-        Salut ! Je m'appelle Maël, et je suis développeur fullstack.
-        Je conçois, développe et mets en production des applications web.
-        Retrouvez sur ce site mes réalisations et mes technologies.
-        N'hésitez pas à <a href="#contact">me contacter</a> ou à regarder <a href="https://cv.mael.marchand.cloud/">mon
-          CV par ici</a> !
-      </div>
-      <p class="reveal-4">Développeur depuis 2018</p>
-    </div>
-  </header>
-  <div class="container">
-    <section id="projects" class="reveal">
-      <h2 class="reveal-1">Mes projets</h2>
-      <div class="project reveal-2">
-        <h3>mc-manager</h3>
-        <p>
-          Ce projet répond à une problématique personnelle : voulant jouer avec des amis et héberger les
-          serveurs Minecraft sur mon serveur personnel, j'ai développé un dashboard permettant d'administrer ces
-          derniers. Il inclut un système de partage et de permissions.
-          Depuis, lancer une nouvelle instance de serveur Minecraft n'a jamais été aussi simple sans hébergeur.
-        </p>
-        <p>
-          <span class="tag tag-language">Python</span>
-          <span class="tag tag-language">HTML/CSS</span>
-          <span class="tag tag-language">JavaScript</span>
-          <span class="tag tag-framework">Django</span>
-          <span class="tag tag-framework">Bootstrap</span>
-          <span class="tag tag-tool">Docker</span>
-          <span class="tag tag-tool">Github Actions</span>
-        </p>
-        <p><a href="https://github.com/Couapy/mc-manager">En savoir plus</a></p>
-      </div>
-      <div class="project reveal-3">
-        <h3>dynhost-updater</h3>
-        <p>
-          Hébergeant mes applications sur mon serveur personnel à domicile sans IP statique, j'ai développé un
-          utilitaire qui met à jour les DNS lorsque l'IP dynamique change.
-        </p>
-        <p>
-          <span class="tag tag-language">Python</span>
-          <span class="tag tag-tool">Docker</span>
-        </p>
-        <p><a href="https://github.com/Couapy/dynhost-updater">En savoir plus</a></p>
-      </div>
-      <div class="project reveal-4">
-        <h3>django-template</h3>
-        <p>
-          Il s'agit d'une bibliothèque d'applications Django prêtes à l'emploi afin de démarrer un projet rapidement.
-          Le développement s'est reposé sur le principe de <em>"ne pas réinventer la roue"</em>.
-          Dans ces applications se trouvent une application de gestion de profil utilisateur, de zone de commentaire,
-          ou encore une solution e-commerce.
-        </p>
-        <p>
-          <span class="tag tag-language">Python</span>
-          <span class="tag tag-language">HTML/CSS</span>
-          <span class="tag tag-language">JavaScript</span>
-          <span class="tag tag-framework">Django</span>
-          <span class="tag tag-framework">Bootstrap</span>
-          <span class="tag tag-tool">Docker</span>
-          <span class="tag tag-tool">Github Actions</span>
-        </p>
-        <p><a href="https://github.com/Couapy/django-template">En savoir plus</a></p>
-      </div>
-      <div class="project reveal-5">
-        <h3>badaiglon.fr</h3>
-        <p>
-          Ce site permettait à l'association sportive Badminton Aiglon de partager les dernières informations, les
-          documents concernant les compétitions (dont le tournoi national "Le tournoi des Aigles").
-          Il n'est malheureusement plus en ligne.
-        </p>
-        <p>
-          <span class="tag tag-language">PHP</span>
-          <span class="tag tag-language">JavaScript</span>
-          <span class="tag tag-framework">Bootstrap</span>
-        </p>
-      </div>
-      <div class="project reveal-6">
-        <h3>Mes autres projets</h3>
-        <p>
-          Puisqu'un développeur n'arrête jamais d'apprendre, je vous propose de venir faire un tour sur mon github pour
-          voir ce sur quoi je travaille d'arrache pied.
-        </p>
-        <p><a href="https://github.com/Couapy">Rejoignons-nous ici !</a></p>
-      </div>
-    </section>
-    <section id="formations" class="reveal">
-      <h2 class="reveal-1">Mes formations et expériences professionnelles</h2>
-      <div class="tree">
-        <div class="branch reveal-2">
-          <p class="date">2022 - aujourd'hui</p>
-          <h3>Développement freelance</h3>
-          <p>
-            À la suite de mon stage, j'ai décidé de me lancer dans le monde professionnel
-            en proposant mes compétences acquises depuis des années.
-            Il s'agit principalement de développement web avec
-            <a href="https://www.djangoproject.com/" target="_blank">Django</a> et
-            <a href="https://reactjs.org/" target="_blank">React</a>.
-          </p>
-        </div>
-        <div class="branch reveal-3">
-          <p class="date">2018 - Aujourd'hui</p>
-          <h3>Formation autodidacte Django / React</h3>
-          <p>
-            Depuis plusieurs années, je me forme à la stack technologique fullstack suivante :
-            Django pour le backend, et React.js pour le frontend.
-            Je les apprécie particulièrement pour leur puissance, et leur efficacité me permettant
-            de réaliser mes projets le plus rapidement et plus qualitativement possible.
-          </p>
-        </div>
-        <div class="branch reveal-4">
-          <p class="date">2021 (6 mois)</p>
-          <h3>Stage ingénieur</h3>
-          <p>
-            Dans le cadre de ma formation ingénieur, j'ai été accueilli chez <a
-              href="https://consignity.fr">Consignity</a>.
-            Lors de ce stage j'ai pu maîtriser <a href="https://nodejs.org/" target="_blank">Node.js</a>,
-            ainsi que <a href="https://reactjs.org/" target="_blank">React</a>.
-            L'accent a été mis sur le traitement de données en temps réel.
-          </p>
-        </div>
-        <div class="branch reveal-5">
-          <p class="date">2018 - 2023</p>
-          <h3>Diplôme d'ingénieur spécialité Informatique</h3>
-          <p>
-            L'UTT (<a href="https://www.utt.fr/" target="_blank">Université de Technologie de Troyes</a>) est une école
-            d'ingénieur publique offrant la formation ISI (<a
-              href="https://www.utt.fr/formations/diplome-d-ingenieur/informatique-et-systemes-d-information"
-              target="_blank">Informatique et Systèmes d'Information</a>).
-            Durant cette formation, j'ai pu maîtriser de nombreuses compétences parmi lesquelles se
-            trouvent la conception logicielle, le développement logiciel, la gestion de projet, ou encore
-            le déploiement d'applications en production.
-          </p>
-        </div>
-        <div class="branch reveal-6">
-          <p class="date">2015 - 2018</p>
-          <h3>Baccalauréat</h3>
-          <p>
-            Diplôme d'État, série S/SVT, spécialité ISN (Informatique et Sciences
-            du Numérique). Obtenu avec mention Bien.
-          </p>
-        </div>
-      </div>
-    </section>
-    <section id="stack" class="reveal">
-      <h2 class="reveal-1">Mes compétences</h2>
-      <h3 class="reveal-2">Ma stack technologique</h3>
-      <div class="stack reveal-3">
-        <span><img src="./assets/images/django.svg" alt="Django logo" loading="lazy">Django</span>
-        <span><img src="./assets/images/python.svg" alt="Python logo" loading="lazy">Python</span>
-        <span><img src="./assets/images/nodejs.svg" alt="NodeJS logo" loading="lazy">NodeJS</span>
-        <span><img src="./assets/images/javascript.svg" alt="JavaScript logo" loading="lazy">JavaScript</span>
-        <span><img src="./assets/images/html5.svg" alt="HTML5 logo" loading="lazy">HTML5</span>
-        <span><img src="./assets/images/css3.svg" alt="CSS3 logo" loading="lazy">CSS3</span>
-        <span><img src="./assets/images/sass.svg" alt="Sass logo" loading="lazy">Sass</span>
-        <span><img src="./assets/images/bootstrap.svg" alt="Bootstrap logo" loading="lazy">Bootstrap</span>
-        <span><img src="./assets/images/docker.svg" alt="Docker logo" loading="lazy">Docker</span>
-        <span><img src="./assets/images/linux.svg" alt="Linux logo" loading="lazy">Linux</span>
-        <span><img src="./assets/images/git.svg" alt="Git logo" loading="lazy">Git</span>
-        <span><img src="./assets/images/github.svg" alt="GitHub logo" loading="lazy">GitHub</span>
-      </div>
-      <h3 class="reveal-4">Mes domaines de prédilection</h3>
-      <p class="reveal-5">
-        Grâce à ce large panel de technologie, cela me permet de développer des sites web (sites vitrine, e-commerce,
-        blog, etc.), mais également des applications de bureau.
-        J'ai également pour habitude de faire les mises en production des applications que je développe grâce à une
-        approche <a href="https://azure.microsoft.com/fr-fr/overview/what-is-devops/">DevOps</a>.
-      </p>
-    </section>
-  </div>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
 
-  <footer id="contact">
-    <div class="container reveal">
-      <h2 class="reveal-1">Me contacter</h2>
-      <p class="reveal-2">Mail : <a href="mailto:contact@marchand.cloud" target="_blank">contact (at)
-          marchand.cloud</a></p>
-      <p class="reveal-2">Linkedin : <a href="https://www.linkedin.com/in/ma%C3%ABl-marchand-197718183/"
-          target="_blank">@maël-marchand-197718183</a></p>
-      <p class="reveal-2">GitHub : <a href="https://github.com/Couapy" target="_blank">@Couapy</a></p>
-      <h3 class="reveal-3">A propos de ce site</h3>
-      <p class="reveal-4">Design et intégration réalisés par <a href="https://mael.marchand.cloud" target="_blank">Maël
-          Marchand</a>.</p>
-      <p class="reveal-4">Projet sous <a href="https://github.com/Couapy/portfolio/blob/main/LICENSE"
-          target="_blank">licence</a>.</p>
+  <header class="site-header wrap">
+    <a class="brand" href="./index.html">Maël Marchand</a>
+    <nav class="site-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="nav-cv" href="./cv.html">Mon CV</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="hero wrap" aria-labelledby="accroche">
+      <div class="hero-text">
+        <p class="eyebrow">Ingénieur logiciel</p>
+        <h1 id="accroche">Je conçois, développe et mets en production des applications web.</h1>
+        <p class="lead">Diplômé de l'UTT, je travaille aujourd'hui sur Autoviza chez NGC-Data, du backend Django jusqu'au déploiement.</p>
+        <div class="actions">
+          <a class="button button-primary" href="https://mael.marchand.cloud/cv-mael-marchand.pdf" download>Télécharger mon CV</a>
+          <a class="button" href="#contact">Me contacter</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="./assets/images/profile.webp" alt="Portrait de Maël Marchand" width="300" height="300">
+        <figcaption>Développeur depuis 2018</figcaption>
+      </figure>
+    </section>
+
+    <section id="parcours" class="background" aria-labelledby="parcours-titre">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2 id="parcours-titre" class="section-title">Parcours</h2>
+          <p>Expériences et formation, de la plus récente à la plus ancienne.</p>
+        </div>
+        <ol class="timeline">
+          <each loop="item in experience.concat(education)">
+            <li>
+              <p class="dates">{{ item.dates }}</p>
+              <div class="entry">
+                <h3>{{ item.title }}<if condition="item.organization"> · {{ item.organization }}</if></h3>
+                <p class="description">{{ item.description }}</p>
+                <p class="skills">{{ item.skills.join(' · ') }}</p>
+              </div>
+            </li>
+          </each>
+        </ol>
+      </div>
+    </section>
+
+    <section id="competences" class="skills-band" aria-labelledby="competences-titre">
+      <div class="wrap">
+        <h2 id="competences-titre" class="section-title">Compétences</h2>
+        <div class="skill-areas">
+          <each loop="skill in skills">
+            <div>
+              <h3>{{ skill.area }}</h3>
+              <ul>
+                <each loop="entry in skill.items">
+                  <li>{{ entry }}</li>
+                </each>
+              </ul>
+            </div>
+          </each>
+        </div>
+        <div class="extras">
+          <div>
+            <h3>Langues</h3>
+            <p>{{ languages.join(' · ') }}</p>
+          </div>
+          <div>
+            <h3>En dehors du code</h3>
+            <p>{{ interests.join(' · ') }}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="wrap">
+      <h2>Un projet, une question ?</h2>
+      <a class="footer-mail" href="mailto:contact@marchand.cloud">contact@marchand.cloud</a>
+      <div class="footer-bottom">
+        <p>© Maël Marchand · Code source sous <a href="https://github.com/Couapy/portfolio/blob/main/LICENSE">licence MIT</a></p>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/ma%C3%ABl-marchand-197718183/">LinkedIn</a></li>
+          <li><a href="https://github.com/Couapy">GitHub</a></li>
+          <li><a href="https://mael.marchand.cloud/cv-mael-marchand.pdf" download>CV (PDF)</a></li>
+        </ul>
+      </div>
     </div>
   </footer>
 </body>

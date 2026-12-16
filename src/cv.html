@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="./assets/images/profile.webp" type="image/webp">
+
+  <title>Maël Marchand · CV ingénieur logiciel</title>
+  <meta name="description" content="CV de Maël Marchand, ingénieur logiciel : Python, Django, React, Node.js, Docker, Kubernetes. Expérience, formation, projets et compétences.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mael.marchand.cloud/cv">
+  <meta property="og:title" content="Maël Marchand · CV ingénieur logiciel">
+  <meta property="og:description" content="CV de Maël Marchand, ingénieur logiciel : Python, Django, React, Node.js, Docker, Kubernetes.">
+  <meta property="og:image" content="./assets/images/profile.webp">
+
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="3d934f3f-0152-4c19-9157-df8f21ea650c"></script>
+
+  <link rel="stylesheet" href="./assets/styles/fonts.css">
+  <link rel="stylesheet" href="./assets/styles/cv.sass">
+</head>
+
+<body>
+  <header class="toolbar">
+    <a href="./index.html">Retour au portfolio</a>
+    <a class="button button-primary" href="https://mael.marchand.cloud/cv-mael-marchand.pdf" download>Télécharger le PDF</a>
+  </header>
+
+  <main class="sheet">
+    <header class="cv-header">
+      <div>
+        <h1>Maël Marchand</h1>
+        <p class="role">Ingénieur logiciel</p>
+        <p class="summary">Diplômé de l'UTT, je travaille aujourd'hui sur Autoviza chez NGC-Data. Je conçois, développe et mets en production des applications web, du backend jusqu'au déploiement.</p>
+      </div>
+      <img src="./assets/images/profile.webp" alt="Portrait de Maël Marchand">
+    </header>
+    <ul class="contacts" aria-label="Coordonnées">
+      <li><a href="mailto:contact@marchand.cloud">contact@marchand.cloud</a></li>
+      <li><a href="tel:+33782882623">07 82 88 26 23</a></li>
+      <li><a href="https://mael.marchand.cloud">mael.marchand.cloud</a></li>
+      <li><a href="https://github.com/Couapy">github.com/Couapy</a></li>
+      <li><a href="https://www.linkedin.com/in/ma%C3%ABl-marchand-197718183/">LinkedIn · maël-marchand-197718183</a></li>
+    </ul>
+
+    <section class="cv-section experience">
+      <h2>Expérience professionnelle</h2>
+      <div class="entries">
+        <each loop="item in experience">
+          <article class="cv-entry">
+            <p class="side">{{ item.dates }}</p>
+            <div>
+              <h3>{{ item.title }}<if condition="item.organization"> · {{ item.organization }}</if></h3>
+              <p>{{ item.description }}</p>
+              <p class="skills">{{ item.skills.join(' · ') }}</p>
+            </div>
+          </article>
+        </each>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Formation</h2>
+      <div class="entries">
+        <each loop="item in education">
+          <article class="cv-entry">
+            <p class="side">{{ item.dates }}</p>
+            <div>
+              <h3>{{ item.title }} · {{ item.organization }}</h3>
+              <p>{{ item.description }}</p>
+              <p class="skills">{{ item.skills.join(' · ') }}</p>
+            </div>
+          </article>
+        </each>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Projets personnels</h2>
+      <div class="entries">
+        <each loop="project in projects">
+          <article class="cv-entry">
+            <h3 class="side"><a href="{{ project.url }}">{{ project.name }}</a></h3>
+            <div>
+              <p>{{ project.description }}</p>
+              <p class="skills">{{ project.skills.join(' · ') }}</p>
+            </div>
+          </article>
+        </each>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Compétences</h2>
+      <dl class="entries">
+        <each loop="skill in skills">
+          <div class="cv-entry">
+            <dt class="side">{{ skill.area }}</dt>
+            <dd>{{ skill.items.join(', ') }}</dd>
+          </div>
+        </each>
+        <div class="cv-entry">
+          <dt class="side">Langues</dt>
+          <dd>{{ languages.join(', ') }}</dd>
+        </div>
+        <div class="cv-entry">
+          <dt class="side">Intérêts</dt>
+          <dd>{{ interests.join(', ') }}</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+</body>
+
+</html>

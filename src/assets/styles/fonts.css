@@ -1,0 +1,6 @@
+/* Self-hosted static fonts: with the Google Fonts files, PDFs printed by Chrome lose the spaces between words, which breaks the CV for applicant tracking systems */
+@import "npm:@fontsource/inter/latin-400.css";
+@import "npm:@fontsource/inter/latin-500.css";
+@import "npm:@fontsource/inter/latin-600.css";
+@import "npm:@fontsource/space-grotesk/latin-500.css";
+@import "npm:@fontsource/space-grotesk/latin-700.css";

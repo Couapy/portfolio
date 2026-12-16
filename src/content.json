@@ -1,0 +1,60 @@
+{
+  "experience": [
+    {
+      "dates": "2023 – aujourd'hui",
+      "title": "Ingénieur logiciel",
+      "organization": "NGC-Data",
+      "description": "Je travaille sur Autoviza : conception, développement et mise en production des évolutions de la plateforme.",
+      "skills": ["Python", "Django"]
+    },
+    {
+      "dates": "2022 – 2023",
+      "title": "Développeur freelance",
+      "description": "Prestations fullstack, principalement en Django et React, de la conception au déploiement.",
+      "skills": ["JavaScript", "React", "Node.js / Express.js", "Docker", "Kubernetes", "GitHub Actions"]
+    },
+    {
+      "dates": "2021 · 6 mois",
+      "title": "Stage ingénieur",
+      "organization": "Consignity",
+      "description": "Node.js et React, avec l'accent sur le traitement de données en temps réel : réseau et systèmes de notifications.",
+      "skills": ["JavaScript", "React", "Node.js / Express.js", "Docker", "Kubernetes"]
+    }
+  ],
+  "education": [
+    {
+      "dates": "2018 – 2023",
+      "title": "Diplôme d'ingénieur, spécialité Informatique",
+      "organization": "UTT",
+      "description": "Université de Technologie de Troyes, formation Informatique et Systèmes d'Information : conception et développement logiciel, gestion de projet, mise en production.",
+      "skills": ["C", "Java", "Docker", "Gestion de projet", "Agile / Scrum"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "mc-manager",
+      "url": "https://github.com/Couapy/mc-manager",
+      "description": "Dashboard pour administrer mes serveurs Minecraft auto-hébergés : partage et permissions.",
+      "skills": ["Python", "Django", "Docker"]
+    },
+    {
+      "name": "dynhost-updater",
+      "url": "https://github.com/Couapy/dynhost-updater",
+      "description": "Utilitaire qui met à jour les DNS lorsque l'IP dynamique de mon serveur à domicile change.",
+      "skills": ["Python", "Docker"]
+    },
+    {
+      "name": "django-template",
+      "url": "https://github.com/Couapy/django-template",
+      "description": "Applications Django prêtes à l'emploi : profils utilisateurs, commentaires, e-commerce.",
+      "skills": ["Python", "Django", "Docker"]
+    }
+  ],
+  "skills": [
+    { "area": "Backend", "items": ["Python", "Django", "Node.js / Express"] },
+    { "area": "Frontend", "items": ["JavaScript", "React", "HTML, CSS, Sass"] },
+    { "area": "Mise en production", "items": ["Docker, Kubernetes", "Linux", "Git, GitHub Actions"] }
+  ],
+  "languages": ["Français", "Anglais B2 (Linguaskill)", "Espagnol B1 (SIELE)"],
+  "interests": ["Natation (BNSSA)", "Badminton", "Secourisme (PSE1)"]
+}
