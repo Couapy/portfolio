@@ -4,7 +4,7 @@ This repository contains my portfolio.
 
 ## Installation
 
-Before installing, [download and install Node.js](https://nodejs.org/en/download/) v14.X.X or higher.
+Before installing, [download and install Node.js](https://nodejs.org/en/download/) v24 or higher.
 
 Installation could be done using [yarn](https://yarnpkg.com/):
 
@@ -12,7 +12,7 @@ Installation could be done using [yarn](https://yarnpkg.com/):
 yarn
 ```
 
-Then the `src` directory should be served by your web server.
+Then start the development server with `yarn dev`, or build the site into `dist` with `yarn build`.
 
 ## License
 

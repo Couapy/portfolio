@@ -8,8 +8,11 @@
     "dev": "parcel serve src/index.html"
   },
   "devDependencies": {
-    "@parcel/transformer-sass": "2.4.0",
-    "parcel": "^2.4.0",
-    "sass": "^1.49.7"
+    "@parcel/transformer-sass": "^2.16.4",
+    "parcel": "^2.16.4",
+    "sass": "^1.109.0"
+  },
+  "resolutions": {
+    "@lezer/lr": "1.4.13"
   }
 }
